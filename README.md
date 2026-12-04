@@ -50,7 +50,7 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 ![Traffic Variations](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/ce463064082e89495fd356d1f0ae9b2df4dad122/images/Traffic%20Variations.png)
 
 
-**Define & calculate high level metrics like (Revenue, potential revenue, products, categories etc…) by month, time, state, channel etc…
+**Define & calculate high level metrics like (Revenue, potential revenue, products, categories etc…) by month, time, state, channel etc…**
 - Added Metrics of Potential Revenue and Revenue. Added slicers of channel, state, months, category to filter the Tree map of Category and Sub category wise Revenue.
 - Potential Revenue found by using the purchased products as well as products that is added to the cart by the user.
 - Revenue is found by using the Purchased Products
@@ -61,14 +61,16 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 ![Metrics](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/bf4178ab94b460b1d2fd558137f8cd373d0ab116/images/Metrics.png)
 
 
-**What is Activity by Brand or category, brad preference, Brand activity by various parameters etc...?
+**What is Activity by Brand or category, brad preference, Brand activity by various parameters etc...?**
 - Revenue by category shows that the Electronics, Computers and Appliances gives highest revenue.
 - Apple, Samsung and Xiaomi Brand contributes more revenue.
 - Between October to December produces more revenue than other months
 - Weekend Friday, Saturday and Sunday produces more revenue than other days.
-* image link
 
-**What is effect of Special Promotions?
+![Brand Category Activity](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/df3932214b52d33649276027e26d1de7f57882d0/images/Brand%20Category%20Activity.png)
+
+
+**What is effect of Special Promotions?**
 - During Promotions in October and November revenue went high compared to other months. 
 - Created a column 'Promo_Status' based on Promotion dataset to identify products which has got Promotion and No Promotion
 - Created a column 'Discount_Tier' based on Discount and segmented to 'No Discount', '1-10%', '11-20%' and 'Above 20%'
