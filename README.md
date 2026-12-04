@@ -14,7 +14,8 @@ Discount were effectively contributed in generating Revenue
 ## Model Relationship
 - Model Relationship made using the column ProductID
 - Since ProductId in Promotion dataset is unique used Many(*) to 1 Cardinality
-*image link
+
+![Model Relationship](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/a25ef15fd1f7c16a0310457ac388b62df64cfe8e/images/Model%20Relationship.png)
 
 ## Measures
 
