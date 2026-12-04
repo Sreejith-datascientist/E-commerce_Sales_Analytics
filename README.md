@@ -41,12 +41,14 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 
 ![Price Variations](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/bb8fd93396a861ea9e3680a2a4accca529a54dcd/images/Price%20Variations.png)
 
-**Is traffic varied by day/time/channel?
+**Is traffic varied by day/time/channel?**
 - Used Line Chart with X axis as Channel and Days of the week, Y axis as Count of UserID
 - Used two slicers channel and Day of week
 - It is clearly visible that Weekend - Friday, Saturday and Sunday is having More Traffic than other days.
 - Both Browser and App have used by Users to buy products
-* image link
+
+![Traffic Variations](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/ce463064082e89495fd356d1f0ae9b2df4dad122/images/Traffic%20Variations.png)
+
 
 **Define & calculate high level metrics like (Revenue, potential revenue, products, categories etc…) by month, time, state, channel etc…
 - Added Metrics of Potential Revenue and Revenue. Added slicers of channel, state, months, category to filter the Tree map of Category and Sub category wise Revenue.
