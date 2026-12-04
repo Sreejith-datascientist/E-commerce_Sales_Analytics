@@ -39,7 +39,7 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 - Both Browser and App Channel used for buying products.
 - Most peak time user activity was between 5 AM to 5 PM. 
 
-(https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/284c78fbc5ba3357b818b91b4cd788197302f644/images/Price%20Variations.png)
+![Price Variations](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/bb8fd93396a861ea9e3680a2a4accca529a54dcd/images/Price%20Variations.png)
 
 **Is traffic varied by day/time/channel?
 - Used Line Chart with X axis as Channel and Days of the week, Y axis as Count of UserID
