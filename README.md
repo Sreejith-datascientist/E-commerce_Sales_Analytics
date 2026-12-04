@@ -31,7 +31,7 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
  
 ## Business Problems
 
-**How is price varying by brand/category/time/channel?
+**How is price varying by brand/category/time/channel?**
 - Used Area Chart for X axis Category and Y Axis Price 
 - To make X axis dynamic used Parameter from Modelling tab and made a dynamic table with columns from Sales dataset Brand, Category, Event_Hour, Channel 
 - Most Priced product category is Electronics, Appliances and Computers etc. 
@@ -39,7 +39,7 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 - Both Browser and App Channel used for buying products.
 - Most peak time user activity was between 5 AM to 5 PM. 
 
-
+images/Price Variations.png
 
 **Is traffic varied by day/time/channel?
 - Used Line Chart with X axis as Channel and Days of the week, Y axis as Count of UserID
