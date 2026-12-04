@@ -11,8 +11,8 @@ Discount were effectively contributed in generating Revenue
 - ProductID data type changed to text for both Sales dataset and Promotion Dataset
 - Removed blank rows
 
-## Model relationship
-- Made using the column ProductID
+## Model Relationship
+- Model Relationship made using the column ProductID
 - Since ProductId in Promotion dataset is unique used Many(*) to 1 Cardinality
 *image link
 
