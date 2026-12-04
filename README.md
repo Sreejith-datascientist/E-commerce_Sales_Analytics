@@ -57,7 +57,9 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 - From the Tree map it is evident that Electronics Category produced more revenue along with Computers and Appliances.
 - Browser produced more revenue than App channel. The October to December month produced more revenue than other months
 - The state MS produced highest revenue of $82K
-* image link
+
+![Metrics](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/bf4178ab94b460b1d2fd558137f8cd373d0ab116/images/Metrics.png)
+
 
 **What is Activity by Brand or category, brad preference, Brand activity by various parameters etc...?
 - Revenue by category shows that the Electronics, Computers and Appliances gives highest revenue.
