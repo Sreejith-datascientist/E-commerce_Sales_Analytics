@@ -79,14 +79,14 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 - Created a Measure Conversion Rate based on people who Viewed the product and Purchased that Product.
 - Based on the Discount Tier chart it is found that People have mostly used 1-10% discount. But more revenue contributed from 11-20%.
 - The above 20% discount may be used for the products that are not moving and that may be reason revenue fell short
-* image link
 
+![Promotions](https://github.com/Sreejith-datascientist/E-commerce_Sales_Analytics/blob/e77bc9c487d4735a7bc656707cd58273f5f85920/images/Promotions.png)
 
-**Conclusion
-- The Usage of Promotion during the Month of October and November have generated more revenue compared to other Months,
+**Conclusion**
+- The Usage of Promotions during the Month of October and November have generated more revenue compared to other Months,
 but non discounted products have more contribution than the discounted products and this may be because of Festive Season.
+- Electronics, Computer and Appliances Category contributing more Revenue.
 
-**Recommendation:
-- Check the Previous Years Sales dataset to compare and know more about the fact that  Festival season is generting more revenue or not.
-- Electronics, Computer and Appliances Category contributing more Revenue
+**Recommendations**
+- Check the Previous Years Sales dataset to compare and know more about the fact that Festival season is generting more revenue or not.
 - Reduce Cart Abondonment Rate by checking any issue on Payment Window.
