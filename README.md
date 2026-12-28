@@ -21,7 +21,7 @@ Discount were effectively contributed in generating Revenue
 
 Potential_Revenue = CALCULATE(SUM(Sales_Data_Ecommerce[price]),FILTER(Sales_Data_Ecommerce,OR(Sales_Data_Ecommerce[event_type] = "Cart", Sales_Data_Ecommerce[event_type] = "Purchase")))
 
-Revenue = CALCULATE([Product_Quantity]*AVERAGE(Sales_Data_Ecommerce[price]),FILTER(Sales_Data_Ecommerce, Sales_Data_Ecommerce[event_type]="Purchase"))
+Revenue = CALCULATE(SUM(Sales_Data_Ecommerce[price]),FILTER(Sales_Data_Ecommerce, Sales_Data_Ecommerce[event_type]="Purchase"))
 
 Cart_Abandonment_Rate = 1-DIVIDE(CALCULATE(COUNTROWS(Sales_Data_Ecommerce),Sales_Data_Ecommerce[event_type] = "Purchase"),CALCULATE(COUNTROWS(Sales_Data_Ecommerce),Sales_Data_Ecommerce[event_type] = "Cart"))
 
