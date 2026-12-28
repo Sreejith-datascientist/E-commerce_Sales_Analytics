@@ -6,6 +6,20 @@ Discount were effectively contributed in generating Revenue
 ## Dataset
 - Sales dataset and Promotion Dataset
 - Added Columns in Sales Dataset are Months, Promo_Status, Discount_Tier
+- Months = MONTH(Sales_Data_Ecommerce[event_date])
+- Promo_Status = IF(
+    ISBLANK(RELATED('Promotion Dataset'[Promotion Id])),
+    "Non-Promoted",
+    "Promoted")
+- Discount_Tier = VAR Disc = RELATED('Promotion Dataset'[Discount])
+                  RETURN
+                  SWITCH(
+                      TRUE(),
+                      ISBLANK(Disc) || Disc = 0, "No Discount",
+                      Disc <= 0.10, "1% - 10%",
+                      Disc <= 0.20, "11% - 20%",
+                      "Above 20%"
+                 )
 
 ## Data Cleaning
 - ProductID data type changed to text for both Sales dataset and Promotion Dataset
