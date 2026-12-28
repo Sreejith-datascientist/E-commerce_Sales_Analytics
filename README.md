@@ -33,7 +33,7 @@ User_Count = DISTINCTCOUNT(Sales_Data_Ecommerce[user_id])
 ## Business Problems
 
 **How is price varying by brand/category/time/channel?**
-- Used Area Chart for X axis Category and Y Axis Price 
+- Used Column Chart for X axis Category and Y Axis Price 
 - To make X axis dynamic used Parameter from Modelling tab and made a dynamic table with columns from Sales dataset Brand, Category, Event_Hour, Channel 
 - Most Priced product category is Electronics, Appliances and Computers etc. 
 - Most Priced Brands are Apple, Samsung, Xiaomi etc. 
